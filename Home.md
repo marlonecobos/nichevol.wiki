@@ -1,4 +1,4 @@
-![](https://github.com/marlonecobos/nichevol/blob/master/wiki_files/nichevol_logo.png)
+![](https://github.com/marlonecobos/nichevol/blob/master/wiki_files/nichevol_logo.png | width=100)
 
 ## What is **nichevol**?
 
