@@ -1,11 +1,60 @@
+<p class="aligncenter">
+    <img src="https://github.com/marlonecobos/nichevol/blob/master/wiki_files/nichevol_logo.png" width="200" height="230" alt="centered image" />
+</p>
+
 <img src="https://github.com/marlonecobos/nichevol/blob/master/wiki_files/nichevol_logo.png" width="200" height="230">
 
 ## Getting started
 
 ### Preparing your data
 
+### Setting a directory
+
+Some of the main functions of **nichevol** use data that need to be loaded from a local directory and others produce results that need to be written in a local directory. Loading data from a local directory and writing the results outside the R environment helps to avoid problems related to RAM limitations. That is why setting a working directory is recommended before starting, as follows:
+
+``` r
+directory <- "DRIVE:/YOUR/DIRECTORY" # change the characters accordingly
+setwd(directory) 
+```
+
+<br>
+
 ### Installing the package
+
+#### Stable version
+The stable version of nichevol is in CRAN and it can be installed and loaded using the code below (we are working on this):
+
+``` r
+install.packages("nichevol")
+```
+
+<br>
+
+#### Latest version
+The most recent version of nichevol is available at a GitHub repository and can be installed using the code below. Please, have in mind that updates will be done on this version continuously.
+
+Note: Try the code below first… If you have any problem during the installation, restart your R session, close other sessions you may have open, and try again. If during the installation you are asked to update packages, please do it. If any of the packages gives an error, please install it alone using `install.packages()`, then try re-installing nichevol again. Also, it may be a good idea to update R and RStudio (if you are using it).
+
+``` r
+# Installing and loading packages
+if (!require(devtools)) {
+    install.packages("devtools")
+}
+if (!require(nichevol)) {
+    devtools::install_github("marlonecobos/nichevol")
+}
+```
 
 <br>
 
 ## A complete example 
+<br>
+
+### Loading the package
+
+Once **nichevol** is installed you can load the package with the
+following line.
+
+``` r
+library(nichevol)
+```
