@@ -7,7 +7,7 @@ Some of the main functions of **nichevol** use data that need to be loaded from 
 
 <br>
 
-<img title="Figure 1. Sugested structure of working directory before starting analyses." alt="Fig 1" src="https://github.com/marlonecobos/nichevol/blob/master/wiki_files/data_structure.png" width="2000" height="265">
+<img title="Figure 1. Sugested structure of working directory before starting analyses." alt="Fig 1" src="https://github.com/marlonecobos/nichevol/blob/master/wiki_files/data_structure.png" width="2000" height="250">
 
 
 ### Setting a directory
