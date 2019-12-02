@@ -8,7 +8,9 @@ Some of the main functions of **nichevol** use data that need to be loaded from 
 <br>
 
 <img src="https://github.com/marlonecobos/nichevol/blob/master/wiki_files/data_structure.png" width="2000" height="200">
-
+<p class="caption">
+Figure 1. Suggested structure of data in a working directory for starting analyses.
+</p>
 
 ### Setting a directory
 Some of the main functions of **nichevol** use data that need to be loaded from a local directory and others produce results that need to be written in a local directory. Loading data from a local directory and writing the results outside the R environment helps to avoid problems related to RAM limitations. That is why setting a working directory is recommended before starting, as follows:
