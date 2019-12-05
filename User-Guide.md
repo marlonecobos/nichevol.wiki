@@ -3,7 +3,7 @@
 ## Getting started
 
 ### Preparing your data
-Some of the main functions of **nichevol** use data that need to be loaded from a local directory and others produce results that need to be written in a local directory. Loading data from a local directory and writing the results outside the R environment helps to avoid problems related to RAM limitations. The figure below shows the way a directory needs to be structured when working on a project considering multiple variables and species.
+Some of the main functions of **nichevol** use data that need to be loaded from a local directory and others produce results that need to be written in a local directory. Loading data from a local directory and writing the results outside the R environment helps to avoid problems related to RAM limitations. The figure below shows how the directory needs to be structured when working on a project considering multiple variables and species.
 
 <br>
 
@@ -33,7 +33,7 @@ install.packages("nichevol")
 
 
 #### Latest version
-The most recent version of **nichevol** is available at a GitHub repository and can be installed using the code below. Please, have in mind that updates will be done on this version continuously.
+The most recent version of **nichevol** is available at a GitHub repository and can be installed using the code below. Please, have in mind that updates will be done on this version continuously, which may introduce problems and instabilities.
 
 Note: Try the code below first… If you have any problem during the installation, restart your R session, close other sessions you may have open, and try again. If during the installation you are asked to update packages, please do it. If any of the packages gives an error, please install it alone using `install.packages()`, then try re-installing **nichevol** again. Also, it may be a good idea to update R and RStudio (if you are using it).
 
