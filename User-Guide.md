@@ -13,7 +13,7 @@ Figure 1. Suggested structure of data in a working directory for starting analys
 </p>
 
 ### Setting a directory
-Some of the main functions of **nichevol** use data that need to be loaded from a local directory and others produce results that need to be written in a local directory. Loading data from a local directory and writing the results outside the R environment helps to avoid problems related to RAM limitations. That is why setting a working directory is recommended before starting, as follows:
+The code below helps to set a working directory before starting analyses:
 
 ``` r
 directory <- "DRIVE:/YOUR/DIRECTORY" # change the characters accordingly
@@ -25,7 +25,7 @@ setwd(directory)
 ### Installing the package
 
 #### Stable version
-The stable version of **nichevol** is in CRAN and it can be installed and loaded using the code below (we are working on this):
+The stable version of **nichevol** is in CRAN and it can be installed using the code below (we are working on this):
 
 ``` r
 install.packages("nichevol")
