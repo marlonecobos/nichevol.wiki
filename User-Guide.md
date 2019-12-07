@@ -7,6 +7,7 @@ Marlon E. Cobos, Hannah L. Owens, and A. Townsend Peterson
       - [Installing the package](#installing-the-package)
   - [A complete example](#a-complete-example)
       - [Loading the package](#loading-the-package)
+      - [Exploring your data](#exploring-your-data)
 
 ## Getting started
 
@@ -64,4 +65,30 @@ Once **nichevol** is installed you can load the package with the following line.
 
 ``` r
 library(nichevol)
+```
+
+<br>
+
+### Exploring your data
+
+Knowing how your data looks like is an important first step before running further analyses.
+
+First, let's see some descriptive statistics of environmental values in the accessible areas and in the species occurrences. 
+
+``` r
+# learn how to use the next function
+help(stats_evals)
+
+# now calculations
+stats <- stats_evals()
+```
+
+Now, let's produce a graphical representation of how environmental values in the accessible areas and in the species occurrences.  
+
+``` r
+# learn how to use the next function
+help(hist_evalues)
+
+# now calculations
+stats <- hist_evalues()
 ```
