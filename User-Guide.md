@@ -1,6 +1,11 @@
-Marlon E. Cobos, Hannah L. Owens, and A. Townsend Peterson
+<html>
+  <head>
+    <style> .img-container {text-align: center;} </style>
+  </head>
+  <img src="https://github.com/marlonecobos/nichevol/blob/master/wiki_files/nichevol_logo.png" width="200" height="230">
+</html>
 
-<img src="https://github.com/marlonecobos/nichevol/blob/master/wiki_files/nichevol_logo.png" width="200" height="230">
+Marlon E. Cobos, Hannah L. Owens, and A. Townsend Peterson
 
   - [Getting started](#getting-started)
       - [Preparing your data](#preparing-your-data)
