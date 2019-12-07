@@ -1,4 +1,13 @@
+Marlon E. Cobos, Hannah L. Owens, and A. Townsend Peterson
+
 <img src="https://github.com/marlonecobos/nichevol/blob/master/wiki_files/nichevol_logo.png" width="200" height="230">
+
+  - [Getting started](#getting-started)
+      - [Preparing your data](#preparing-your-data)
+      - [Setting a directory](#setting-a-directory)
+      - [Installing the package](#installing-the-package)
+  - [A complete example](#a-complete-example)
+      - [Loading the package](#loading-the-package)
 
 ## Getting started
 
