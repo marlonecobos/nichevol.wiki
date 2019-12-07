@@ -1,8 +1,6 @@
-<style> .img-container {text-align: center;} </style>
 <img src="https://github.com/marlonecobos/nichevol/blob/master/wiki_files/nichevol_logo.png" width="200" height="230">
 
 Marlon E. Cobos, Hannah L. Owens, and A. Townsend Peterson
-
   - [Getting started](#getting-started)
       - [Preparing your data](#preparing-your-data)
       - [Setting a directory](#setting-a-directory)
