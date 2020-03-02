@@ -39,7 +39,7 @@ setwd(directory)
 ### Installing the package
 
 #### Stable version
-The stable version of **nichevol** is in CRAN and it can be installed using the code below (we are working on this):
+The stable version of **nichevol** is in CRAN and it can be installed using the code below:
 
 ``` r
 install.packages("nichevol")
