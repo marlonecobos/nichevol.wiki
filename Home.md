@@ -6,8 +6,8 @@ Marlon E. Cobos, Hannah L. Owens, and A. Townsend Peterson
 
 ## News
 
-* Check our [User Guide](https://github.com/marlonecobos/nichevol/wiki/User-Guide) for further details on how to install and use **nichevol**.
 * **nichevol** is now on CRAN, you can find it [here](https://cran.r-project.org/web/packages/nichevol/index.html).
+* Check our [User Guide](https://github.com/marlonecobos/nichevol/wiki/User-Guide) for further details on how to install and use **nichevol**.
 
 <br>
 
