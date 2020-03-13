@@ -74,26 +74,67 @@ library(nichevol)
 
 <br>
 
-### Exploring your data
+### Example data
 
-Knowing how your data looks like is an important first step before running further analyses.
+The following code helps in getting the variable mean annual temperature from the WorldClim database. The example data for species occurrences and spatial polygons representing their accessible areas will be loaded here. If you have your own data in your working directory you may want to load them using `raster::raster()` for a variable, `rgdal::readOGR()` for spatial polygons, and `read.csv()` for occurrences.
+
+``` r
+# getting temperature at coarse resolution
+tmpd <- file.path(tempdir(), "bios") # temporal directory
+dir.create(tmpd)
+temp <- raster::getData("worldclim", var = "bio", res = 10, path = tmpd)[[1]]
+
+# example data
+data("m_list", package = "nichevol") # list of accessible areas
+data("occ_list", package = "nichevol") # list of occurrence records
+```
+
+<br>
+
+### Exploring example data
+
+Knowing how the data looks like is an important first step before running further analyses.
 
 First, let's see some descriptive statistics of environmental values in the accessible areas and in the species occurrences. 
 
 ``` r
-# learn how to use the next function
-help(stats_evals)
+# learn how to use the function
+help(stats_eval)
 
-# now calculations
-stats <- stats_evals()
+# running stats
+stat <- stats_eval(stats = c("mean", "sd", "median", "range"),
+                   Ms = m_list, occurrences = occ_list, species = "species",
+                   longitude = "x", latitude = "y", variable = temp)
+
+# see stats
+stat
+#> $M_stats
+#>   Species     mean       sd median range1 range2
+#> 1 RD 9830 218.4736 55.10421    240     14    263
+#> 2 RD 3351 244.6283 14.77594    249    175    272
+#> 3 RD 6933 152.9771 76.81137    168     -1    269
+#> 4 RD 761  222.2735 52.64984    238    -27    263
+#> 5 RD 6773 245.2930 10.68543    248    160    269
+#> 6 RD 7516 211.0188 78.19016    256    -31    288
+#> 
+#> $Occurrence_stats
+#>   Species     mean       sd median range1 range2
+#> 1 RD 9830 255.5667 4.279523    255    245    263
+#> 2 RD 3351 254.9320 4.120879    254    244    266
+#> 3 RD 6933 259.9392 5.271185    260    243    269
+#> 4 RD 761  255.4200 4.279293    255    246    263
+#> 5 RD 6773 250.1370 5.173714    250    240    268
+#> 6 RD 7516 259.0946 6.296892    260    241    278
 ```
 
-Now, let's produce a graphical representation of how environmental values in the accessible areas and in the species occurrences.  
+Now, let's produce a graphical representation of environmental values in the accessible areas and in the species occurrences. The plots are produced by species.
 
 ``` r
 # learn how to use the next function
 help(hist_evalues)
 
-# now calculations
-stats <- hist_evalues()
+# creating the plot for one species
+hist_evalues(M = m_list[[1]], occurrences = occ_list[[1]], species = "species",
+             longitude = "x", latitude = "y", variable = temp,
+             CL_lines = c(95, 99), col = c("blue", "red"))
 ```
