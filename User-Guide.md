@@ -87,6 +87,7 @@ dir.create(tmpd)
 temp <- raster::getData("worldclim", var = "bio", res = 10, path = tmpd)[[1]]
 
 # example data
+data("tree", package = "nichevol") # a simple phylogenetic tree for demonstrations
 data("m_list", package = "nichevol") # list of accessible areas
 data("occ_list", package = "nichevol") # list of occurrence records
 ```
@@ -159,10 +160,10 @@ bin_tab <- bin_table(Ms = m_list, occurrences = occ_list, species = "species",
                      longitude = "x", latitude = "y", variable = temp, 
                      percentage_out = 5, bin_size = 10)
 
-# the table
-bin_tab[, 1:8]
+# the table (only 8 columns are shown here)
+bin_tab
 
-#>         20 to 30 31 to 40 41 to 50 51 to 60 61 to 70 71 to 80 81 to 90 91 to 100 
+#>         21 to 30 31 to 40 41 to 50 51 to 60 61 to 70 71 to 80 81 to 90 91 to 100 
 #> RD 9830 "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"       
 #> RD 3351 "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"      
 #> RD 6933 "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"       
@@ -177,4 +178,32 @@ bin_tab[, 1:8]
 
 These functions work with one variable at the time, but users can perform several analyses in a loop if needed.
 
- 
+**Maximum parsimony reconstructions**
+
+``` r
+# learn how to use the functions
+help(bin_par_rec)
+help(smooth_rec)
+
+# reconstruction
+par_rec_table <- bin_par_rec(tree_data)
+
+# smoothing
+s_par_rec_table <- smooth_rec(par_rec_table)
+
+# ancestral reconstruction results (only 8 columns are shown here)
+s_par_rec_table
+
+#>         21 to 30 31 to 40 41 to 50 51 to 60 61 to 70 71 to 80 81 to 90 91 to 100
+#> RD 9830 "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"       
+#> RD 3351 "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"      
+#> RD 6933 "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"       
+#> RD 761  "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"       
+#> RD 6773 "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"       
+#> RD 7516 "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"  
+#> 7       "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"      
+#> 8       "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"      
+#> 9       "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"      
+#> 10      "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"      
+#> 11      "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"  
+```
