@@ -21,10 +21,12 @@ Some of the main functions of **nichevol** use data that need to be loaded from 
 
 <br>
 
-<img src="https://github.com/marlonecobos/nichevol/blob/master/wiki_files/data_structure.png" width="2000" height="200">
+<img src="https://github.com/marlonecobos/nichevol/blob/master/wiki_files/data_structure.png" width="2000" height="570">
 <p class="caption">
 Figure 1. Suggested structure of data in a working directory for starting analyses, when more than one environmental variable needs to be considered. An example of how each file should look like is presented.
 </p>
+
+<br>
 
 ### Setting a directory
 The code below helps to set a working directory before starting analyses:
@@ -138,3 +140,5 @@ hist_evalues(M = m_list[[1]], occurrences = occ_list[[1]], species = "species",
              longitude = "x", latitude = "y", variable = temp,
              CL_lines = c(95, 99), col = c("blue", "red"))
 ```
+
+<img src="https://github.com/marlonecobos/nichevol/blob/master/wiki_files/hist.png" width="2000" height="570">
