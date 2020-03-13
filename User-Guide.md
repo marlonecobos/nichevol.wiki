@@ -21,7 +21,7 @@ Some of the main functions of **nichevol** use data that need to be loaded from 
 
 <br>
 
-<img src="https://github.com/marlonecobos/nichevol/blob/master/wiki_files/data_structure.png" width="2000" height="570">
+<img src="https://github.com/marlonecobos/nichevol/blob/master/wiki_files/data_structure.png" width="2000" height="400">
 <p class="caption">
 Figure 1. Suggested structure of data in a working directory for starting analyses, when more than one environmental variable needs to be considered. An example of how each file should look like is presented.
 </p>
@@ -141,4 +141,4 @@ hist_evalues(M = m_list[[1]], occurrences = occ_list[[1]], species = "species",
              CL_lines = c(95, 99), col = c("blue", "red"))
 ```
 
-<img src="https://github.com/marlonecobos/nichevol/blob/master/wiki_files/hist.png" width="2000" height="570">
+<img src="https://github.com/marlonecobos/nichevol/blob/master/wiki_files/hist.png" width="2000" height="300">
