@@ -132,7 +132,7 @@ stat
 Now, let's produce a graphical representation of environmental values in the accessible areas and in the species occurrences. The plots are produced by species.
 
 ``` r
-# learn how to use the next function
+# learn how to use the function
 help(hist_evalues)
 
 # creating the plot for one species
@@ -142,3 +142,19 @@ hist_evalues(M = m_list[[1]], occurrences = occ_list[[1]], species = "species",
 ```
 
 <img src="https://github.com/marlonecobos/nichevol/blob/master/wiki_files/hist.png" width="2000" height="350">
+
+<br>
+
+### Preparing tables of ecological niche characters
+
+The code below helps in creating tables of niche characters considering one environmental variable. Potential values of characters are: 0 = not present, 1 = present, and ? = uncertain.
+
+``` r
+# learn how to use the function
+help(bin_table)
+
+# preparing binned characters of niche for all species
+bin_tab <- bin_table(Ms = m_list, occurrences = occ_list, species = "species",
+                     longitude = "x", latitude = "y", variable = temp, 
+                     percentage_out = 5, bin_size = 10)
+```
