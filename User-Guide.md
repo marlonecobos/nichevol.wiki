@@ -160,7 +160,7 @@ bin_tab <- bin_table(Ms = m_list, occurrences = occ_list, species = "species",
                      percentage_out = 5, bin_size = 10)
 
 # the table
-bin_tab[, 1:8
+bin_tab[, 1:8]
 
 #>         20 to 30 31 to 40 41 to 50 51 to 60 61 to 70 71 to 80 81 to 90 91 to 100 
 #> RD 9830 "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"       
