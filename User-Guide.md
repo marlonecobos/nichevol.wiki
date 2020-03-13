@@ -23,7 +23,7 @@ Some of the main functions of **nichevol** use data that need to be loaded from 
 
 <img src="https://github.com/marlonecobos/nichevol/blob/master/wiki_files/data_structure.png" width="2000" height="200">
 <p class="caption">
-Figure 1. Suggested structure of data in a working directory for starting analyses.
+Figure 1. Suggested structure of data in a working directory for starting analyses, when more than one environmental variable needs to be considered.
 </p>
 
 ### Setting a directory
