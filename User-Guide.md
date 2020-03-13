@@ -176,7 +176,21 @@ bin_tab
 
 ### Ancestral reconstructions and smoothing
 
-These functions work with one variable at the time, but users can perform several analyses in a loop if needed.
+Tow options for ancestral reconstruction of niche characters are currently available, maximum parsimony and maximum likelihood. After reconstructions, a smoothing process is necessary to avoid suitable environments to be discontinuous because of absences or uncertainties present in between the ranges of suitable values. These functions work with one variable at the time, but users can perform several analyses in a loop if needed.
+
+<br>
+
+**Data for reconstructions**
+
+``` r
+# renaming tree tips
+tree$tip.label <- rownames(bin_tab)
+
+# joining tree with data
+tree_data <- geiger::treedata(tree, bin_tab)
+```
+
+<br>
 
 **Maximum parsimony reconstructions**
 
@@ -207,3 +221,63 @@ s_par_rec_table
 #> 10      "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"      
 #> 11      "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"  
 ```
+
+<br>
+
+**Maximum likelihood reconstructions**
+
+``` r
+# learn how to use the functions
+help(bin_ml_rec)
+
+# reconstruction
+ml_rec_table <- bin_ml_rec(tree_data)
+
+# smoothing
+s_ml_rec_table <- smooth_rec(ml_rec_table)
+
+# ancestral reconstruction results (only 8 columns are shown here)
+s_ml_rec_table
+
+#>         21 to 30 31 to 40 41 to 50 51 to 60 61 to 70 71 to 80 81 to 90 91 to 100
+#> RD 9830 "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"       
+#> RD 3351 "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"      
+#> RD 6933 "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"       
+#> RD 761  "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"       
+#> RD 6773 "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"       
+#> RD 7516 "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"  
+#> 7       "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"      
+#> 8       "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"      
+#> 9       "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"      
+#> 10      "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"      
+#> 11      "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0" 
+#> LogLik  NA       NA       NA       NA       NA       NA       NA       NA       
+#> Rates   NA       NA       NA       NA       NA       NA       NA       NA       
+#> SE      NA       NA       NA       NA       NA       NA       NA       NA
+```
+
+<br>
+
+### Plotting results 
+
+The figure to be produced with the following lines of code has two panels: (1) the left panel shows (as bar-plots) the niches of the species and the reconstructed niches of the ancestors; and (2) the right panel shows how these niches have evolved after comparing the ancestral niches aginst the niches of their descendants.
+
+``` r 
+# learn how to use the functions
+help(plot.phylo)
+help(niche_labels)
+help(niche_legend)
+
+# plotting
+par(mfrow = c(1, 2)) 
+plot.phylo(tree, label.offset = 0.04)
+niche_labels(tree, s_ml_rec_table, label_type = "tip_node", height = 0.6, width = 1.3)
+niche_legend(position = "topleft", cex = 0.6)
+
+plot.phylo(tree, label.offset = 0.04)
+niche_labels(tree, s_ml_rec_table, label_type = "tip", height = 0.6, width = 1.3)
+nichevol_labels(tree, s_ml_rec_table, height = 0.6, width = 1.3)
+nichevol_legend(position = "topleft", cex = 0.6)
+```
+
+<img src="https://github.com/marlonecobos/nichevol/blob/master/wiki_files/nichevol_plot.png" width="2000" height="350">
