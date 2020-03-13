@@ -8,9 +8,13 @@ Marlon E. Cobos, Hannah L. Owens, and A. Townsend Peterson
       - [Preparing your data](#preparing-your-data)
       - [Setting a directory](#setting-a-directory)
       - [Installing the package](#installing-the-package)
-  - [A complete example](#a-complete-example)
+  - [An example using one variable](#an-example-using-one-variable)
       - [Loading the package](#loading-the-package)
-      - [Exploring your data](#exploring-your-data)
+      - [Example data](#example-data)
+      - [Exploring example data](#exploring-example-data)
+      - [Preparing tables of ecological niche characters](#preparing-tables-of-ecological-niche-characters)
+      - [Ancestral reconstructions and smoothing](#ancestral-reconstructions-and-smoothing)
+      - [Plotting results](#plotting-results)
 
 <hr>
 
@@ -130,6 +134,8 @@ stat
 #> 5 RD 6773 250.1370 5.173714    250    240    268
 #> 6 RD 7516 259.0946 6.296892    260    241    278
 ```
+
+<br>
 
 Now, let's produce a graphical representation of environmental values in the accessible areas and in the species occurrences. The plots are produced by species.
 
