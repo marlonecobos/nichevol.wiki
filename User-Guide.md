@@ -268,16 +268,16 @@ help(plot.phylo)
 help(niche_labels)
 help(niche_legend)
 
-# plotting
+# plotting results from maximum parsimony 
 par(mfrow = c(1, 2)) 
 plot.phylo(tree, label.offset = 0.04)
-niche_labels(tree, s_ml_rec_table, label_type = "tip_node", height = 0.6, width = 1.3)
+niche_labels(tree, s_par_rec_table, label_type = "tip_node", height = 0.6, width = 1.3)
 niche_legend(position = "topleft", cex = 0.6)
 
 plot.phylo(tree, label.offset = 0.04)
-niche_labels(tree, s_ml_rec_table, label_type = "tip", height = 0.6, width = 1.3)
-nichevol_labels(tree, s_ml_rec_table, height = 0.6, width = 1.3)
+niche_labels(tree, s_par_rec_table, label_type = "tip", height = 0.6, width = 1.3)
+nichevol_labels(tree, s_par_rec_table, height = 0.6, width = 1.3)
 nichevol_legend(position = "topleft", cex = 0.6)
 ```
 
-<img src="https://github.com/marlonecobos/nichevol/blob/master/wiki_files/nichevol_plot.png" width="2000" height="350">
+<img src="https://github.com/marlonecobos/nichevol/blob/master/wiki_files/nichevol_plot.png" width="2000" height="370">
