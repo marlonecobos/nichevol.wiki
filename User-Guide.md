@@ -286,4 +286,6 @@ nichevol_labels(tree, s_par_rec_table, height = 0.6, width = 1.3)
 nichevol_legend(position = "topleft", cex = 0.6)
 ```
 
+<br>
+
 <img src="https://github.com/marlonecobos/nichevol/blob/master/wiki_files/nichevol_plot.png" width="2000" height="370">
