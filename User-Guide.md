@@ -169,3 +169,12 @@ bin_tab[, 1:8]
 #> RD 761  "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"       
 #> RD 6773 "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"       
 #> RD 7516 "0"      "0"      "0"      "0"      "0"      "0"      "0"      "0"       
+```
+
+<br>
+
+### Ancestral reconstructions and smoothing
+
+These functions work with one variable at the time, but users can perform several analyses in a loop if needed.
+
+ 
