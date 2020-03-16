@@ -8,8 +8,8 @@ Marlon E. Cobos, Hannah L. Owens, and A. Townsend Peterson
       - [Preparing your data](#preparing-your-data)
       - [Setting a directory](#setting-a-directory)
       - [Installing the package](#installing-the-package)
-  - [An example using one variable](#an-example-using-one-variable)
       - [Loading the package](#loading-the-package)
+  - [An example using one variable](#an-example-using-one-variable)
       - [Example data](#example-data)
       - [Exploring example data](#exploring-example-data)
       - [Preparing tables of ecological niche characters](#preparing-tables-of-ecological-niche-characters)
@@ -69,7 +69,6 @@ if (!require(nichevol)) {
 
 <br>
 
-## An example using one variable
 ### Loading the package
 
 Once **nichevol** is installed you can load the package with the following line.
@@ -80,6 +79,7 @@ library(nichevol)
 
 <br>
 
+## An example using one variable
 ### Example data
 
 The following code helps in getting the variable mean annual temperature from the WorldClim database. The example data for species occurrences and spatial polygons representing their accessible areas will be loaded here. If you have your own data in your working directory you may want to load them using `raster::raster()` for a variable, `rgdal::readOGR()` for spatial polygons, `ape::read.nexus` for phylogenetic trees, and `read.csv()` for occurrences. Accessible areas and occurrence records for multiple species need to be put in two distinct lists (see examples).
