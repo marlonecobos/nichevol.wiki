@@ -1,0 +1,6 @@
+* [Home](https://github.com/marlonecobos/nichevol/wiki)
+  * [News](https://github.com/marlonecobos/nichevol/wiki#news)
+  * [What is nichevol?](https://github.com/marlonecobos/nichevol/wiki#what-is-nichevol)
+* [User Guide](https://github.com/marlonecobos/nichevol/wiki/User-Guide)
+  * [Getting started](https://github.com/marlonecobos/nichevol/wiki/User-Guide#getting-started)
+  * [An example using one variable](https://github.com/marlonecobos/nichevol/wiki/User-Guide#an-example-using-one-variable)
