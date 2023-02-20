@@ -85,22 +85,28 @@ library(nichevol)
 The following code helps in getting the variable Annual Mean Temperature from the WorldClim database. The example data for species occurrences and spatial polygons representing their accessible areas will be loaded here. If you have your own data in your working directory you may want to load them using `raster::raster()` for a variable, `rgdal::readOGR()` for spatial polygons, `ape::read.nexus()` for phylogenetic trees, and `read.csv()` for occurrences. Accessible areas and occurrence records for multiple species need to be put in two distinct lists (see examples below).
 
 ``` r
-# getting temperature at coarse resolution
-tmpd <- file.path(tempdir(), "bios") # temporal directory
-dir.create(tmpd)
-temp <- raster::getData("worldclim", var = "bio", res = 10, path = tmpd)[[1]]
-
 # example data
-data("tree", package = "nichevol") # a simple phylogenetic tree for demonstrations
-data("m_list", package = "nichevol") # list of accessible areas
-data("occ_list", package = "nichevol") # list of occurrence records
+## list of species records
+data("occ_list", package = "nichevol")
+
+## list of species accessible areas
+m_files <- list.files(system.file("extdata", package = "nichevol"),
+                      pattern = "m\\d.gpkg", full.names = TRUE)
+
+m_list <- lapply(m_files, terra::vect)
+
+## raster variable
+temp <- rast(system.file("extdata", "temp.tif", package = "nichevol"))
+
+# a simple phylogenetic tree for demonstrations
+data("tree", package = "nichevol")
 ```
 
 <br>
 
 ### Exploring example data
 
-Knowing how the data looks like is an important first step before running further analyses.
+Knowing what the data looks like is an important first step before running further analyses.
 
 First, let's see some descriptive statistics of environmental values in the accessible areas and in the species occurrences. 
 
