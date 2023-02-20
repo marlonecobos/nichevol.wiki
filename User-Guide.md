@@ -98,7 +98,7 @@ m_list <- lapply(m_files, terra::vect)
 ## raster variable
 temp <- rast(system.file("extdata", "temp.tif", package = "nichevol"))
 
-# a simple phylogenetic tree for demonstrations
+## a simple phylogenetic tree for demonstrations
 data("tree", package = "nichevol")
 ```
 
